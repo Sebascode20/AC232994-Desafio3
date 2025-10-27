@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "165496947671",
+    "project_id": "portalempleo-5fc09",
+    "storage_bucket": "portalempleo-5fc09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165496947671:android:32c6cce1d25811f2da0192",
+        "android_client_info": {
+          "package_name": "com.example.portalempleo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-ni7eMVaPim4fOK81d1VZ0PLh33HGnFA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
